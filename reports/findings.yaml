@@ -38,10 +38,10 @@ data_issues:
     true_levels: 3         # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  experiment_name: "MP285_Wheat_Yield_Prediction"
+  best_run_id: "f9b4793b9b5b4f09ad3d0a10b418088a"        # the MLflow run id of your v1 model
+  registered_model_name: "MP285_Wheat_Yield_Prediction_Model"
+  champion_version: 3
 
 monitoring:
   psi:
