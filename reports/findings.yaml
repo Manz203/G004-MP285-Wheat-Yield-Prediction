@@ -44,19 +44,22 @@ tracking:
   champion_version: null
 
 monitoring:
-  psi:                     # cleaned train.csv vs later.csv, 10 bins
-    rainfall_mm: null
-    fertilizer_kg: null
-    sowing_delay_days: null
-    irrigation_count: null
-    soil_ph: null
-    farm_acres: null
-  most_drifted_feature: null
-  mae_by_group:            # v1 on later.csv, per value of tehsil
+  psi:
+    rainfall_mm: 0.053042
+    fertilizer_kg: 2.705030
+    sowing_delay_days: 0.047501
+    irrigation_count: 0.159681
+    soil_ph: 0.007285
+    farm_acres: 0.020820
+
+  most_drifted_feature: fertilizer_kg
+
+  mae_by_group:
     'Tehsil North': null
     'Tehsil South': null
     'Tehsil West': null
+
   worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+  mae_v1_on_check: null
+  mae_v2_on_check: null
+  decision: null
