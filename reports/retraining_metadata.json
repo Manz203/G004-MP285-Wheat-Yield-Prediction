@@ -1,0 +1,11 @@
+{
+    "experiment_name": "MP285_Wheat_Yield_Prediction_v2",
+    "run_id": "060a3506cc904504aaece6ca5c654116",
+    "training_rows": 1210,
+    "check_rows": 90,
+    "mae_v2_on_check": 2.237671661867796,
+    "v1_sha256": "ce90da25f71cd5c7b36b28acd9c13ec48e53bd74126b1ef6df1974a400c00704",
+    "v2_sha256": "3c2ef6bfa0bbb537d5e8aba462fe7b2ce59ea428059c4eaa4c17ae7688b591f8",
+    "train_sha256": "004146f09ead992481aaa0c0875440f9b4b154e4de2fa173a40d47eafea68f8b",
+    "later_sha256": "4a25518e71932543151cd5df22b9b008400ba257538ea900dca3e946e862c12f"
+}
