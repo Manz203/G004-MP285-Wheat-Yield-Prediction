@@ -113,3 +113,32 @@ def test_predict_returns_503_when_model_missing(monkeypatch, tmp_path):
 
     assert response.status_code == 503
     assert response.json()["detail"] == "Champion model is not available yet."
+
+
+def test_predict_writes_json_log(monkeypatch, tmp_path, caplog):
+    import json
+    import logging
+
+    class FakeModel:
+        def predict(self, dataframe):
+            return np.array([42.5])
+
+    model_file = tmp_path / "model.joblib"
+    model_file.touch()
+
+    monkeypatch.setattr(api, "MODEL_PATH", model_file)
+    monkeypatch.setattr(api, "model", FakeModel())
+
+    with caplog.at_level(logging.INFO, logger="mp285.api"):
+        response = client.post("/predict", json=valid_payload())
+
+    assert response.status_code == 200
+
+    record = json.loads(caplog.records[-1].getMessage())
+    assert record["event"] == "prediction"
+    assert record["status"] == 200
+    assert record["prediction"] == 42.5
+    assert record["input"]["seed_variety"] == "HD-2967"
+    assert "request_id" in record
+    assert "latency_ms" in record
+    assert "timestamp" in record
