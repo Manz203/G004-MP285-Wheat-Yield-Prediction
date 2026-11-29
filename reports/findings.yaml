@@ -55,11 +55,11 @@ monitoring:
   most_drifted_feature: fertilizer_kg
 
   mae_by_group:
-    'Tehsil North': null
-    'Tehsil South': null
-    'Tehsil West': null
+    'Tehsil North': 1.536009
+    'Tehsil South': 1.621313
+    'Tehsil West': 8.376667
 
-  worst_served_group: null
+  worst_served_group: 'Tehsil West'
   mae_v1_on_check: null
   mae_v2_on_check: null
   decision: null
