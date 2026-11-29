@@ -1,0 +1,10 @@
+{
+    "model": "models/model_v1.joblib",
+    "dataset": "data/raw/later.csv",
+    "mae_by_group": {
+        "Tehsil North": 1.536009,
+        "Tehsil South": 1.621313,
+        "Tehsil West": 8.376667
+    },
+    "worst_served_group": "Tehsil West"
+}

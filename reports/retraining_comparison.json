@@ -1,0 +1,11 @@
+{
+    "check_rows": 90,
+    "mae_v1_on_check": 3.1734008518779837,
+    "mae_v2_on_check": 2.237671661867796,
+    "improvement_pct": 29.48663700825673,
+    "min_improvement_pct": 0.0,
+    "decision": "promote",
+    "applied": true,
+    "final_registered_version": 3,
+    "v2_run_id": "060a3506cc904504aaece6ca5c654116"
+}
