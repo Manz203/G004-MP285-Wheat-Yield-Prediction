@@ -1,45 +1,44 @@
+
 # MP285 findings --- fill in every value, keep every key.
 # The marking tool reads this file. Write null only where the comment says so.
 # Use the exact column names and group values from your data files.
 
-group_id: "G004"          # your group id, e.g. "G042"
+group_id: "G004"
 problem_id: "MP285"
 
 data_issues:
-  # For each of the 7 kinds: present: true or false.
-  # If present is false, leave the other values as null.
   leaking_column:
     present: false
-    column: null           # the column that must not be used as a feature
+    column: null
   unit_mixup:
     present: false
-    column: null           # the column recorded in a different unit
-    group_value: null      # the value of tehsil whose rows are affected
-    factor: null           # wrong value = right value x factor
+    column: null
+    group_value: null
+    factor: null
   sentinel_value:
     present: true
-    column: irrigation_count  # the column with the sentinel value
-    value: -1          # the special number typed instead of a blank
-    count: 40          # how many rows have it
+    column: irrigation_count
+    value: -1
+    count: 40
   duplicate_rows:
     present: false
-    count: null            # number of EXTRA copies (rows you would delete)
+    count: null
   stuck_sensor:
     present: false
     column: null
-    start_date: null       # first date with the stuck value, YYYY-MM-DD
-    end_date: null         # last date with the stuck value, YYYY-MM-DD
+    start_date: null
+    end_date: null
   target_typos:
     present: true
-    count: 8               # rows whose target was typed 10 times too big
+    count: 8
   spelling_variants:
     present: true
     column: seed_variety
-    true_levels: 3         # how many real categories there are after cleaning
+    true_levels: 3
 
 tracking:
   experiment_name: "MP285_Wheat_Yield_Prediction"
-  best_run_id: "f9b4793b9b5b4f09ad3d0a10b418088a"        # the MLflow run id of your v1 model
+  best_run_id: "f9b4793b9b5b4f09ad3d0a10b418088a"
   registered_model_name: "MP285_Wheat_Yield_Prediction_Model"
   champion_version: 3
 
@@ -53,13 +52,12 @@ monitoring:
     farm_acres: 0.020820
 
   most_drifted_feature: fertilizer_kg
-
   mae_by_group:
     'Tehsil North': 1.536009
     'Tehsil South': 1.621313
     'Tehsil West': 8.376667
 
   worst_served_group: 'Tehsil West'
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+  mae_v1_on_check: 3.1734008518779837
+  mae_v2_on_check: 2.237671661867796
+  decision: promote
