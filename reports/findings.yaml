@@ -40,8 +40,8 @@ data_issues:
 tracking:
   experiment_name: null
   best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  registered_model_name: "MP285_Wheat_Yield_Prediction_Model"
+  champion_version: 3
 
 monitoring:
   psi:
@@ -60,6 +60,6 @@ monitoring:
     'Tehsil West': null
 
   worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+  mae_v1_on_check: 3.1734008518779837
+  mae_v2_on_check: 2.237671661867796
+  decision: promote
