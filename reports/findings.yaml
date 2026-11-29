@@ -38,8 +38,8 @@ data_issues:
     true_levels: 3         # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
+  experiment_name: "MP285_Wheat_Yield_Prediction"
+  best_run_id: "f9b4793b9b5b4f09ad3d0a10b418088a"
   registered_model_name: "MP285_Wheat_Yield_Prediction_Model"
   champion_version: 3
 
@@ -53,13 +53,14 @@ monitoring:
     farm_acres: 0.020820
 
   most_drifted_feature: fertilizer_kg
-
   mae_by_group:
-    'Tehsil North': null
-    'Tehsil South': null
-    'Tehsil West': null
+    'Tehsil North': 1.536009
+    'Tehsil South': 1.621313
+    'Tehsil West': 8.376667
 
-  worst_served_group: null
+  worst_served_group: 'Tehsil West'
+
+
   mae_v1_on_check: 3.1734008518779837
   mae_v2_on_check: 2.237671661867796
   decision: promote
